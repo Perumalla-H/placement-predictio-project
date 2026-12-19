@@ -1,0 +1,53 @@
+{
+  "best": "Logistic Regression",
+  "results": {
+    "Logistic Regression": {
+      "accuracy": 0.7,
+      "precision": 0.65,
+      "recall": 0.6893939393939394,
+      "f1": 0.6691176470588235,
+      "confusion_matrix": [
+        [
+          119,
+          49
+        ],
+        [
+          41,
+          91
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.6833333333333333,
+      "precision": 0.6434108527131783,
+      "recall": 0.6287878787878788,
+      "f1": 0.6360153256704981,
+      "confusion_matrix": [
+        [
+          122,
+          46
+        ],
+        [
+          49,
+          83
+        ]
+      ]
+    },
+    "XGBoost": {
+      "accuracy": 0.69,
+      "precision": 0.6466165413533834,
+      "recall": 0.6515151515151515,
+      "f1": 0.6490566037735849,
+      "confusion_matrix": [
+        [
+          121,
+          47
+        ],
+        [
+          46,
+          86
+        ]
+      ]
+    }
+  }
+}
